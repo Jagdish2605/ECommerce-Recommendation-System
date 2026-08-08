@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>E-Commerce Recommendation System</title>
+    <script src="js/auth.js"></script>
+<script>
+    requireLogin();
+</script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+    <div class="logo">
+        E-Commerce
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pages/products.html">Products</a>
+        <a href="pages/analytics.html">Analytics</a>
+
+        <a href="pages/login.html" id="loginLink">Login</a>
+        <a href="pages/register.html" id="registerLink">Register</a>
+        <a href="#" id="logoutLink">Logout</a>
+    </nav>
+</header>
+
+    <main>
+
+        <section class="hero">
+
+            <h1>
+                Welcome to E-Commerce
+            </h1>
+
+            <p>
+                Discover products and get personalized recommendations.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for products..."
+                >
+
+                <button id="searchButton">
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="products-section">
+
+            <h2>
+                Products
+            </h2>
+
+            <div id="productsContainer" class="products-container">
+
+                <!-- Products will be loaded here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+<script>
+    requireLogin();
+
+    const loginLink = document.getElementById("loginLink");
+    const registerLink = document.getElementById("registerLink");
+    const logoutLink = document.getElementById("logoutLink");
+
+    if (isLoggedIn()) {
+        loginLink.style.display = "none";
+        registerLink.style.display = "none";
+        logoutLink.style.display = "inline";
+    } else {
+        logoutLink.style.display = "none";
+    }
+
+    logoutLink.addEventListener("click", function(event) {
+        event.preventDefault();
+        logout();
+    });
+</script>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

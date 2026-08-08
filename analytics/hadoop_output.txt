@@ -1,0 +1,4 @@
+apple	1
+dell	3
+laptop	4
+samsung	1

@@ -1,0 +1,31 @@
+product_id,product_name,brand,category_id,description,price,stock,image_url
+1,Apple MacBook Air M3,Apple,3,"Lightweight laptop with Apple M3 chip, 16GB RAM, Retina display, 512GB SSD",114999.00,20,images/macbook_air_m3.jpg
+2,Dell XPS 13,Dell,3,"Premium ultrabook with Intel Core Ultra processor, 16GB RAM and 512GB SSD",104999.00,15,images/dell_xps13.jpg
+3,HP Spectre x360,HP,3,"Convertible touchscreen laptop with Intel Core Ultra processor",109999.00,12,images/hp_spectre.jpg
+4,Lenovo ThinkPad X1 Carbon,Lenovo,3,"Business laptop with Intel processor, lightweight carbon fiber body",129999.00,10,images/thinkpad_x1.jpg
+5,ASUS ROG Strix G16,ASUS,3,"Gaming laptop with Intel Core i9 processor and NVIDIA RTX graphics",139999.00,8,images/rog_g16.jpg
+6,Samsung Galaxy S25,Samsung,2,"Flagship Android smartphone with AMOLED display and AI features",84999.00,30,images/s25.jpg
+7,iPhone 17,Apple,2,"Apple smartphone with A19 chip and advanced camera system",99999.00,25,images/iphone17.jpg
+8,OnePlus 14,OnePlus,2,"Premium Android smartphone with Snapdragon processor",64999.00,22,images/oneplus14.jpg
+9,Logitech MX Master 3S,Logitech,4,"Wireless ergonomic mouse for productivity and professionals",9999.00,50,images/mx_master3s.jpg
+10,Sony WH-1000XM6,Sony,4,"Wireless noise cancelling Bluetooth headphones",34999.00,18,images/sony_wh1000xm6.jpg
+11,Apple MacBook Pro 14,Apple,3,"Professional laptop with Apple M4 Pro chip, Liquid Retina XDR display and 512GB SSD",169999.00,10,images/macbook_pro14.jpg
+12,Dell Inspiron 14,Dell,3,"Versatile laptop with Intel Core i7 processor, 16GB RAM and 512GB SSD",74999.00,18,images/dell_inspiron14.jpg
+13,Lenovo Legion 5,Lenovo,3,"Gaming laptop with AMD Ryzen processor, NVIDIA RTX graphics and high refresh rate display",114999.00,9,images/lenovo_legion5.jpg
+14,ASUS Zenbook 14,ASUS,3,"Slim premium laptop with OLED display, Intel processor and 16GB RAM",89999.00,14,images/asus_zenbook14.jpg
+15,HP Pavilion Plus 14,HP,3,"Compact productivity laptop with OLED display, Intel Core i7 and 16GB RAM",82999.00,16,images/hp_pavilion14.jpg
+16,Google Pixel 9,Google,2,"Android smartphone with advanced AI features and high quality camera system",79999.00,20,images/pixel9.jpg
+17,Samsung Galaxy S25 Ultra,Samsung,2,"Premium smartphone with large AMOLED display, advanced cameras and S Pen support",129999.00,12,images/s25_ultra.jpg
+18,OnePlus 13,OnePlus,2,"High performance smartphone with Snapdragon processor and fast charging",69999.00,24,images/oneplus13.jpg
+19,Xiaomi 15 Pro,Xiaomi,2,"Premium Android smartphone with AMOLED display and flagship processor",74999.00,20,images/xiaomi15_pro.jpg
+20,Nothing Phone 3,Nothing,2,"Modern smartphone with distinctive design, AMOLED display and fast performance",49999.00,25,images/nothing_phone3.jpg
+21,Logitech G Pro X Superlight,Logitech,4,"Lightweight wireless gaming mouse with high precision optical sensor",12999.00,35,images/logitech_gpro.jpg
+22,Keychron K2,Keychron,4,"Wireless mechanical keyboard with RGB backlight and compact layout",8999.00,30,images/keychron_k2.jpg
+23,Logitech MX Keys S,Logitech,4,"Wireless productivity keyboard with smart illumination and multi-device support",10999.00,28,images/mx_keys_s.jpg
+24,Razer BlackWidow V4,Razer,4,"Mechanical gaming keyboard with RGB lighting and programmable controls",14999.00,20,images/razer_blackwidow.jpg
+25,Apple AirPods Pro 2,Apple,4,"Wireless earbuds with active noise cancellation and spatial audio",24999.00,30,images/airpods_pro2.jpg
+26,Samsung Galaxy Buds3 Pro,Samsung,4,"Premium wireless earbuds with adaptive noise cancellation and high quality audio",17999.00,25,images/galaxy_buds3_pro.jpg
+27,Sony WH-CH720N,Sony,4,"Lightweight wireless headphones with noise cancellation and long battery life",9999.00,22,images/sony_whch720n.jpg
+28,LG 27 Inch UltraGear Monitor,LG,1,"27 inch gaming monitor with high refresh rate, IPS panel and low response time",29999.00,14,images/lg_ultragear27.jpg
+29,Samsung 27 Inch Odyssey G5,Samsung,1,"Curved gaming monitor with high refresh rate, QHD resolution and immersive display",27999.00,12,images/samsung_odyssey_g5.jpg
+30,Philips Air Fryer,Philips,8,"Digital air fryer with rapid air technology, adjustable temperature and large cooking capacity",8999.00,20,images/philips_airfryer.jpg

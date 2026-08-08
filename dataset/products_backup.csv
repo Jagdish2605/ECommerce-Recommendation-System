@@ -1,0 +1,11 @@
+product_id,product_name,brand,category_id,description,price,stock,image_url
+1,Apple MacBook Air M3,Apple,3,"Lightweight laptop with Apple M3 chip, 16GB RAM, Retina display, 512GB SSD",114999.00,20,images/macbook_air_m3.jpg
+2,Dell XPS 13,Dell,3,"Premium ultrabook with Intel Core Ultra processor, 16GB RAM and 512GB SSD",104999.00,15,images/dell_xps13.jpg
+3,HP Spectre x360,HP,3,Convertible touchscreen laptop with Intel Core Ultra processor,109999.00,12,images/hp_spectre.jpg
+4,Lenovo ThinkPad X1 Carbon,Lenovo,3,"Business laptop with Intel processor, lightweight carbon fiber body",129999.00,10,images/thinkpad_x1.jpg
+5,ASUS ROG Strix G16,ASUS,3,Gaming laptop with Intel Core i9 processor and NVIDIA RTX graphics,139999.00,8,images/rog_g16.jpg
+6,Samsung Galaxy S25,Samsung,2,Flagship Android smartphone with AMOLED display and AI features,84999.00,30,images/s25.jpg
+7,iPhone 17,Apple,2,Apple smartphone with A19 chip and advanced camera system,99999.00,25,images/iphone17.jpg
+8,OnePlus 14,OnePlus,2,Premium Android smartphone with Snapdragon processor,64999.00,22,images/oneplus14.jpg
+9,Logitech MX Master 3S,Logitech,4,Wireless ergonomic mouse for productivity and professionals,9999.00,50,images/mx_master3s.jpg
+10,Sony WH-1000XM6,Sony,4,Wireless noise cancelling Bluetooth headphones,34999.00,18,images/sony_wh1000xm6.jpg

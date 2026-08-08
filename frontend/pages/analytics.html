@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Analytics Dashboard</title>
+        <script src="../js/auth.js"></script>
+        <script>
+            requireLogin();
+        </script>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            E-Commerce
+        </div>
+
+        <nav>
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="analytics-section">
+
+            <h1>
+                Search Analytics Dashboard
+            </h1>
+
+
+            <div class="analytics-cards">
+
+                <div class="analytics-card">
+
+                    <h3>
+                        Total Searches
+                    </h3>
+
+                    <p id="totalSearches">
+                        Loading...
+                    </p>
+
+                </div>
+
+
+                <div class="analytics-card">
+
+                    <h3>
+                        Most Searched Keyword
+                    </h3>
+
+                    <p id="mostSearched">
+                        Loading...
+                    </p>
+
+                </div>
+
+
+                <div class="analytics-card">
+
+                    <h3>
+                        Top Search Count
+                    </h3>
+
+                    <p id="topSearchCount">
+                        Loading...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <section class="analytics-table-section">
+
+                <h2>
+                    Search Keywords
+                </h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Keyword
+                            </th>
+
+                            <th>
+                                Search Count
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="analyticsTable">
+
+                        <tr>
+
+                            <td colspan="2">
+                                Loading analytics...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <section class="analytics-chart-section">
+
+    <h2>
+        Search Frequency
+    </h2>
+
+    <div id="searchChart" class="search-chart">
+        Loading chart...
+    </div>
+
+</section>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/analytics.js"></script>
+
+</body>
+
+</html>
